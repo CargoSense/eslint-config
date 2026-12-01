@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.0.1",
     "eslint-plugin-array-func": "^5.1.1",
     "eslint-plugin-sort-class-members": "^1.22.1"
   },
